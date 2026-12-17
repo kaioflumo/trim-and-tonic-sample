@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trim &amp; Tonic Barber Co. — Louisa, KY</title>
+<style>
+:root { --bg: #fdf8f1; --ink: #33261a; --muted: #7a6a58; --accent: #b4552d; --accent-ink: #ffffff; --soft: #f6e7d7; --card: #ffffff; --line: #eadfce; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+       background: var(--bg); color: var(--ink); line-height: 1.65;
+       -webkit-font-smoothing: antialiased; }
+.hero { text-align: center; padding: 4.5rem 1.25rem 3rem; max-width: 780px; margin: 0 auto; }
+.hero .town { text-transform: uppercase; letter-spacing: .18em; font-size: .8rem;
+              font-weight: 700; color: var(--accent); }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.08; letter-spacing: -.02em;
+           margin: .6rem 0 .4rem; font-weight: 800; }
+.hero .tagline { font-size: 1.2rem; color: var(--muted); }
+.hero .est { display: inline-block; margin-top: 1rem; font-size: .85rem; font-weight: 600;
+             color: var(--accent); border: 1px solid var(--line); border-radius: 999px;
+             padding: .25rem .9rem; background: var(--card); }
+.hero h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); line-height: 1.25; letter-spacing: -.01em;
+           margin: 2.6rem 0 .7rem; font-weight: 750; }
+.hero .sub { font-size: 1.12rem; color: var(--muted); max-width: 620px; margin: 0 auto; }
+.hero-bg { position: relative; max-width: none; margin: 0; min-height: 88vh;
+           padding: 6.5rem 1.25rem 5.5rem; display: flex; flex-direction: column;
+           align-items: center; justify-content: center;
+           background-size: cover; background-position: center; }
+.hero-bg::before { content: ""; position: absolute; inset: 0;
+           background: linear-gradient(rgba(253, 248, 241, .9), rgba(253, 248, 241, .74) 52%, rgba(253, 248, 241, .86)); }
+.hero-bg > * { position: relative; }
+.band { position: relative; background-size: cover; background-position: center;
+        min-height: 52vh; display: flex; flex-direction: column; align-items: center;
+        justify-content: center; text-align: center; padding: 4.5rem 1.25rem;
+        margin-bottom: 3rem; }
+.band::before { content: ""; position: absolute; inset: 0;
+        background: linear-gradient(rgba(253, 248, 241, .84), rgba(253, 248, 241, .78)); }
+.band > * { position: relative; }
+.band h3 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); letter-spacing: -.01em; font-weight: 800; }
+.band h3::after { content: ""; display: block; width: 44px; height: 3px; border-radius: 2px;
+                  background: var(--accent); margin: .7rem auto 0; }
+.band p { margin-top: .9rem; font-size: 1.12rem; max-width: 620px; color: var(--muted); }
+.wrap { max-width: 840px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+.offer { background: var(--soft); border: 1px solid var(--line); border-radius: 14px;
+         padding: 1.3rem 1.6rem; margin-bottom: 1.5rem; text-align: center;
+         font-size: 1.12rem; font-weight: 650; }
+.offer .offer-label { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .14em;
+                      text-transform: uppercase; color: var(--accent); margin-bottom: .3rem; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+          padding: 2rem 2.2rem; margin-bottom: 1.5rem;
+          box-shadow: 0 1px 3px rgba(20, 24, 30, .05), 0 10px 30px rgba(20, 24, 30, .04); }
+section h3 { font-size: 1.4rem; letter-spacing: -.01em; margin-bottom: .7rem; font-weight: 750; }
+section h3::after { content: ""; display: block; width: 44px; height: 3px; border-radius: 2px;
+                    background: var(--accent); margin-top: .55rem; }
+ul { list-style: none; margin-top: .9rem; }
+li { padding: .55rem 0 .55rem 1.6rem; position: relative; border-bottom: 1px solid var(--line); }
+li:last-child { border-bottom: 0; }
+li::before { content: ""; position: absolute; left: .15rem; top: 1.05rem; width: 7px; height: 7px;
+             border-radius: 50%; background: var(--accent); }
+.hours { white-space: pre-line; }
+.address { white-space: pre-line; font-size: 1.08rem; font-weight: 600; }
+.findus a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.findus a:hover { text-decoration: underline; }
+.note { color: var(--muted); margin-top: .8rem; }
+.contact a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+.big-phone { font-size: 1.6rem; display: block; margin: .6rem 0 .2rem; letter-spacing: -.01em; }
+footer { text-align: center; padding: .5rem 1.25rem 3rem; color: var(--muted); font-size: .95rem; }
+@media (max-width: 560px) {
+  .hero { padding: 3rem 1.1rem 2.2rem; }
+  .hero-bg { padding: 4.5rem 1.1rem 3.5rem; min-height: 78vh; }
+  .band { padding: 3.5rem 1.1rem; min-height: 44vh; }
+  section { padding: 1.5rem 1.3rem; }
+}
+</style>
+</head>
+<body>
+<div class="hero hero-bg" role="img" aria-label="Trim &amp; Tonic Barber Co." style="background-image: url('images/hero.webp')">
+  <p class="town">Louisa, KY</p>
+  <h1>Trim &amp; Tonic Barber Co.</h1>
+  <p class="tagline">Look good, feel great.</p>
+  <span class="est">Est. 2016</span>
+  <h2>Walk in ordinary. Walk out glowing.</h2>
+  <p class="sub">Trim &amp; Tonic Barber Co. is Louisa, KY&#x27;s spot for a fresh look and a little time that&#x27;s all yours.</p>
+</div>
+
+<div class="wrap">
+<div class="offer"><span class="offer-label">Special offer</span>First visit? $5 off any haircut — just mention this website.</div>
+
+  <section>
+    <h3>A chair with your name on it</h3>
+    <p>Trim &amp; Tonic is a two-chair barber shop on Main Street in Louisa. We keep it simple: sharp cuts, hot towels, fair prices, and no appointment needed. Most folks are in the chair within fifteen minutes, and every cut finishes with a hot towel and a straight-razor cleanup around the ears.</p>
+  </section>
+</div>
+
+<div class="band" role="img" aria-label="Two chairs, no long wait" style="background-image: url('images/band-haircut.webp')">
+  <h3>Two chairs, no long wait</h3>
+  <p>Walk-ins are welcome all day — most folks are in the chair within fifteen minutes.</p>
+</div>
+
+<div class="wrap">
+  <section>
+    <h3>Services &amp; treatments</h3>
+    <p>At Trim &amp; Tonic Barber Co., every appointment starts with listening. Here&#x27;s what we can do for you:</p>
+    <ul>
+          <li>Haircut — $22</li>
+          <li>Skin fade — $25</li>
+          <li>Buzz cut — $14</li>
+          <li>Kids&#x27; cut (12 and under) — $16</li>
+          <li>Senior cut (65 and over) — $16</li>
+          <li>Beard trim with hot towel — $15</li>
+          <li>Straight-razor shave — $25</li>
+          <li>Haircut + beard combo — $32</li>
+    </ul>
+  </section>
+</div>
+
+<div class="band" role="img" aria-label="The hot towel finish, every time" style="background-image: url('images/band-hottowel.webp')">
+  <h3>The hot towel finish, every time</h3>
+  <p>Every cut ends with a hot towel and a straight-razor cleanup around the ears and neck. It&#x27;s included in the price, not an extra.</p>
+</div>
+
+<div class="wrap">
+  <section>
+    <h3>Hours</h3>
+    <p class="hours">Tuesday – Friday: 8:00 AM – 6:00 PM
+Saturday: 8:00 AM – 2:00 PM
+Sunday &amp; Monday: Closed</p>
+    <p class="note"><em>Appointments recommended — walk-ins welcome when a chair is free.</em></p>
+  </section>
+
+  <section class="findus">
+    <h3>Find us</h3>
+    <p class="address">214 East Main Street
+Louisa, KY 41230</p>
+    <p class="note"><a href="https://www.google.com/maps/search/?api=1&query=214%20East%20Main%20Street%2C%20Louisa%2C%20KY%2041230">Get directions &rarr;</a></p>
+  </section>
+
+  <section class="contact">
+    <h3>Book your visit</h3>
+    <p>Call or email to book. New faces are always welcome at Trim &amp; Tonic Barber Co..</p>
+    <a class="big-phone" href="tel:6065550147">📞 (606) 555-0147</a>
+    <a href="mailto:hello@trimandtonic.example.com">✉️ hello@trimandtonic.example.com</a>
+  </section>
+</div>
+
+<footer>Making Louisa, KY look good, one visit at a time. · Est. 2016</footer>
+<a class="call-btn" href="tel:6065550147">📞 Call (606) 555-0147</a>
+<style>.call-btn { position: fixed; left: 50%; transform: translateX(-50%); bottom: 1rem; z-index: 50; background: var(--accent); color: var(--accent_ink); font-weight: 700; text-decoration: none; white-space: nowrap; padding: .8rem 1.7rem; border-radius: 999px; box-shadow: 0 8px 24px rgba(20, 24, 30, .28); font-size: 1.05rem; } body { padding-bottom: 4.4rem; }</style>
+</body>
+</html>
